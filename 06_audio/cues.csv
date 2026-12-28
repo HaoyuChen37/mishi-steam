@@ -1,0 +1,21 @@
+sample_0,time_s,shot,near_frame_1,event,duration_s
+0,0.000000,1,1,Induction motor settling,4.4000
+0,0.000000,1,1,Quiet kitchen air,30.0000
+11040,0.230000,1,7,Last bubbles under the cap,2.9700
+48000,1.000000,1,25,Timer reaches zero,0.2025
+152000,3.166667,1,77,Heater relay opens,0.2500
+184000,3.833333,1,93,Glaze settles,0.2375
+278000,5.791667,2,20,Glazed key descends,1.1000
+324000,6.750000,2,43,Sliding bolt,0.7100
+328000,6.833333,2,45,Pad takes up travel,0.2725
+356000,7.416667,2,59,Latch clears,0.3350
+386000,8.041667,2,74,Gasket separates,0.3025
+394000,8.208333,2,78,Hinge damper moving,3.9400
+412000,8.583333,2,87,Two steam streams,6.7200
+424000,8.833333,2,93,Key returns,0.1725
+606000,12.625000,3,64,Travel stop,0.3400
+608000,12.666667,3,65,Settling against stop,0.3075
+646080,13.460000,3,84,Condensation begins to collect,1.5000
+748000,15.583333,4,15,Drops gathering and sliding,1.5800
+904800,18.850000,4,93,Surface moisture and escaping air,5.8900
+1201920,25.040000,6,2,Last moisture,2.2700
