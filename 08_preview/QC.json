@@ -1,0 +1,992 @@
+{
+  "encoding": {
+    "master": {
+      "audio_correlation": [
+        0.997036,
+        0.997018
+      ],
+      "audio_peak_lag_samples": [
+        0,
+        0
+      ],
+      "audio_rate_hz": 48000,
+      "duration_s": 30,
+      "frame_count": 720,
+      "integrated_lufs": -21.3,
+      "lra_lu": 12.0,
+      "motion": [
+        {
+          "equal_neighbors": [],
+          "mean_luma_range": [
+            82.14,
+            110.01
+          ],
+          "neighbor_mad": [
+            1.062,
+            2.427,
+            7.18
+          ],
+          "peak_neighbor_frame": 79,
+          "shot": 1,
+          "smallest_std": 43.52
+        },
+        {
+          "equal_neighbors": [],
+          "mean_luma_range": [
+            80.75,
+            124.49
+          ],
+          "neighbor_mad": [
+            2.879,
+            5.199,
+            17.989
+          ],
+          "peak_neighbor_frame": 68,
+          "shot": 2,
+          "smallest_std": 49.02
+        },
+        {
+          "equal_neighbors": [],
+          "mean_luma_range": [
+            93.09,
+            127.78
+          ],
+          "neighbor_mad": [
+            1.724,
+            2.712,
+            4.521
+          ],
+          "peak_neighbor_frame": 16,
+          "shot": 3,
+          "smallest_std": 65.89
+        },
+        {
+          "equal_neighbors": [],
+          "mean_luma_range": [
+            71.37,
+            184.12
+          ],
+          "neighbor_mad": [
+            6.711,
+            17.671,
+            36.768
+          ],
+          "peak_neighbor_frame": 90,
+          "shot": 4,
+          "smallest_std": 31.14
+        },
+        {
+          "equal_neighbors": [],
+          "mean_luma_range": [
+            186.5,
+            189.2
+          ],
+          "neighbor_mad": [
+            5.31,
+            9.323,
+            11.949
+          ],
+          "peak_neighbor_frame": 87,
+          "shot": 5,
+          "smallest_std": 33.94
+        },
+        {
+          "equal_neighbors": [],
+          "mean_luma_range": [
+            91.75,
+            186.26
+          ],
+          "neighbor_mad": [
+            0.521,
+            7.288,
+            32.256
+          ],
+          "peak_neighbor_frame": 2,
+          "shot": 6,
+          "smallest_std": 33.74
+        }
+      ],
+      "peak_dbtp": -2.3,
+      "resolution": [
+        1280,
+        720
+      ],
+      "sha256": "af46a5619b817972f4485acf0965d18f638632a3f794239f3855630990320b12",
+      "ssim": [
+        {
+          "all_low": 0.993771,
+          "all_mean": 0.994498,
+          "lowest_frame": 76,
+          "shot": 1,
+          "y_low": 0.99429
+        },
+        {
+          "all_low": 0.992379,
+          "all_mean": 0.994206,
+          "lowest_frame": 119,
+          "shot": 2,
+          "y_low": 0.992939
+        },
+        {
+          "all_low": 0.991235,
+          "all_mean": 0.993456,
+          "lowest_frame": 119,
+          "shot": 3,
+          "y_low": 0.99255
+        },
+        {
+          "all_low": 0.987869,
+          "all_mean": 0.991748,
+          "lowest_frame": 63,
+          "shot": 4,
+          "y_low": 0.986806
+        },
+        {
+          "all_low": 0.991226,
+          "all_mean": 0.992039,
+          "lowest_frame": 12,
+          "shot": 5,
+          "y_low": 0.990821
+        },
+        {
+          "all_low": 0.988368,
+          "all_mean": 0.992626,
+          "lowest_frame": 15,
+          "shot": 6,
+          "y_low": 0.989928
+        }
+      ],
+      "video_kbps": 5227.4
+    },
+    "reviews": [
+      {
+        "audio_correlation": [
+          0.997925,
+          0.997931
+        ],
+        "audio_peak_lag_samples": [
+          0,
+          0
+        ],
+        "audio_rate_hz": 48000,
+        "duration_s": 5,
+        "frame_count": 120,
+        "integrated_lufs": -24.2,
+        "lra_lu": 1.5,
+        "peak_dbtp": -3.9,
+        "resolution": [
+          640,
+          360
+        ],
+        "sha256": "28494139c03f58994be280db2e82e5d64dad02088c01c371ed25fc497ae96171",
+        "ssim": [
+          {
+            "all_low": 0.983389,
+            "all_mean": 0.987497,
+            "lowest_frame": 96,
+            "shot": 1,
+            "y_low": 0.986693
+          }
+        ],
+        "video_kbps": 253.5
+      },
+      {
+        "audio_correlation": [
+          0.980856,
+          0.978832
+        ],
+        "audio_peak_lag_samples": [
+          0,
+          0
+        ],
+        "audio_rate_hz": 48000,
+        "duration_s": 5,
+        "frame_count": 120,
+        "integrated_lufs": -17.3,
+        "lra_lu": 5.0,
+        "peak_dbtp": -2.3,
+        "resolution": [
+          640,
+          360
+        ],
+        "sha256": "542ba9e0f5b77aeb8fc7c8651a17195b2da46bacef1440993e174b0e99afadfb",
+        "ssim": [
+          {
+            "all_low": 0.974582,
+            "all_mean": 0.986269,
+            "lowest_frame": 120,
+            "shot": 2,
+            "y_low": 0.975416
+          }
+        ],
+        "video_kbps": 353.6
+      },
+      {
+        "audio_correlation": [
+          0.984964,
+          0.985735
+        ],
+        "audio_peak_lag_samples": [
+          0,
+          0
+        ],
+        "audio_rate_hz": 48000,
+        "duration_s": 5,
+        "frame_count": 120,
+        "integrated_lufs": -18.8,
+        "lra_lu": 3.8,
+        "peak_dbtp": -3.2,
+        "resolution": [
+          640,
+          360
+        ],
+        "sha256": "1de73388946bb9bb0fb58b3a5e826811081802c4cc3d28a4ce366acd7e8253b2",
+        "ssim": [
+          {
+            "all_low": 0.975354,
+            "all_mean": 0.983106,
+            "lowest_frame": 120,
+            "shot": 3,
+            "y_low": 0.974797
+          }
+        ],
+        "video_kbps": 531.3
+      },
+      {
+        "audio_correlation": [
+          0.993609,
+          0.993556
+        ],
+        "audio_peak_lag_samples": [
+          0,
+          0
+        ],
+        "audio_rate_hz": 48000,
+        "duration_s": 5,
+        "frame_count": 120,
+        "integrated_lufs": -27.6,
+        "lra_lu": 1.2,
+        "peak_dbtp": -11.3,
+        "resolution": [
+          640,
+          360
+        ],
+        "sha256": "637979699c75199ed474d1e2e44ac4412cc0bcaf7e1a5b1d5e154d95b6170d70",
+        "ssim": [
+          {
+            "all_low": 0.939883,
+            "all_mean": 0.973132,
+            "lowest_frame": 60,
+            "shot": 4,
+            "y_low": 0.91854
+          }
+        ],
+        "video_kbps": 648.9
+      },
+      {
+        "audio_correlation": [
+          0.994504,
+          0.993751
+        ],
+        "audio_peak_lag_samples": [
+          0,
+          0
+        ],
+        "audio_rate_hz": 48000,
+        "duration_s": 5,
+        "frame_count": 120,
+        "integrated_lufs": -24.5,
+        "lra_lu": 0.6,
+        "peak_dbtp": -13.6,
+        "resolution": [
+          640,
+          360
+        ],
+        "sha256": "167cc44f846ba868e94dcad4df63647d0956f04fdceb7984302caeab570febb8",
+        "ssim": [
+          {
+            "all_low": 0.975075,
+            "all_mean": 0.98032,
+            "lowest_frame": 120,
+            "shot": 5,
+            "y_low": 0.970206
+          }
+        ],
+        "video_kbps": 495.4
+      },
+      {
+        "audio_correlation": [
+          0.996217,
+          0.997059
+        ],
+        "audio_peak_lag_samples": [
+          0,
+          0
+        ],
+        "audio_rate_hz": 48000,
+        "duration_s": 5,
+        "frame_count": 120,
+        "integrated_lufs": -25.6,
+        "lra_lu": 5.8,
+        "peak_dbtp": -12.9,
+        "resolution": [
+          640,
+          360
+        ],
+        "sha256": "261544445c5517fa37173372f80f8e1885a4737066f605da644b76f42813aee9",
+        "ssim": [
+          {
+            "all_low": 0.970748,
+            "all_mean": 0.981008,
+            "lowest_frame": 17,
+            "shot": 6,
+            "y_low": 0.969205
+          }
+        ],
+        "video_kbps": 736.9
+      }
+    ],
+    "wav": {
+      "integrated_lufs": -21.2,
+      "lra_lu": 12.1,
+      "peak_dbtp": -2.3
+    }
+  },
+  "environment": "Linux x86_64 | Blender 4.5.18 LTS | Cycles CPU | Python 3.12.3 | FFmpeg 6.1.1",
+  "methods": {
+    "audio": "AAC 按 MP4 时间表取有效部分，逐声道与同段 PCM 求相关。记录前后 4000 采样点内的相关峰偏移。响度用 FFmpeg ebur128 测量。",
+    "encoding": "ffprobe 解码核对全部帧时间戳。按合成时的缩放和 BT.709 矩阵将原图转为 YUV420，再用 FFmpeg ssim 滤镜与交付视频逐帧比较。",
+    "frames": "对照原图与重渲帧。PNG 的渲染耗时元数据会影响整文件哈希。两图均解码至 RGB 每通道 16 位，使用三个通道逐样点误差。像素级阈值按三个通道的最大绝对差计算。",
+    "material_edit": "第 60 帧改色后相对于移位重渲版的像素差。over_16_levels_pixels 表示最大通道绝对变化超过 4112/65535 的像素数。",
+    "mechanical_frames": "第 2、3 镜四组硬件间的网格表面相交检查，排除组内、曲线、米粒、水珠和雾。",
+    "motion": "将视频解码至 160 × 90 的灰度信号，在每镜内部量取相邻帧平均绝对差的最小、中位和最大值。亮度按 0 至 255 计。",
+    "replay": "调用 02_assets/replay.py，在本机将工程单独复制至新目录，重开从第 120 帧跳到 1、60、120。另在副本中改一个材质色值，保存重开并重新渲染第 60 帧。",
+    "scene": "逐镜禁用自动执行重开，调用 02_assets/check_scene.py。另用交付的生成脚本重建原始数据与六份工程，比较场景测量。"
+  },
+  "regenerated_inputs": {
+    "arrays_match": 6,
+    "byte_matches": {
+      "02_assets/source/kernels.csv": true,
+      "03_cache/mist.json": true,
+      "03_cache/mist_S01.npz": true,
+      "03_cache/mist_S02.npz": true,
+      "03_cache/mist_S03.npz": true,
+      "03_cache/mist_S04.npz": true,
+      "03_cache/mist_S05.npz": true,
+      "03_cache/mist_S06.npz": true,
+      "06_audio/Mishi_Foley.wav": true,
+      "06_audio/cues.csv": true
+    },
+    "numpy": "1.26.4",
+    "python": "3.12.3",
+    "scipy": "1.11.4"
+  },
+  "render_series": [
+    {
+      "combined_scanlines_sha256": "a1ffd46884d91384e02783199d07d3f0381d7883d4ead932a4acdcea50ea6cd7",
+      "frames": 120,
+      "project_sha256": "1eee00dbaf32f37f56f1b7f994d644f0d75c95d89353b7cec793fc313b7f8464",
+      "shot": 1
+    },
+    {
+      "combined_scanlines_sha256": "f17165e8752f4ea08297fbb49282a9c901414b149eb6f0436a1483bc98534aed",
+      "frames": 120,
+      "project_sha256": "d39f365561a7de51095f50c6ffaf3dbc90d5b72400347a362fb10c2b747a7623",
+      "shot": 2
+    },
+    {
+      "combined_scanlines_sha256": "8c2a600f6ba768996dc3dfa5f63f3c38238a0e10ca22f17098c731e7729094bf",
+      "frames": 120,
+      "project_sha256": "b5dfb93450565c4808d201a76c1efb0bf4b10029415229d5737e25d135e01f9d",
+      "shot": 3
+    },
+    {
+      "combined_scanlines_sha256": "ba0cae5dec2bff64b4b47cbb6f3b97dc875c04c6685ce956b84e511bec6f3aff",
+      "frames": 120,
+      "project_sha256": "0a342e314c68ed5158022bc42a62167b3b4bbc9b6fd8ddd5a58270c07d23c411",
+      "shot": 4
+    },
+    {
+      "combined_scanlines_sha256": "88c464b7d932b6342b45fa4fd015228e0aa508df16e166a95301b154934603bb",
+      "frames": 120,
+      "project_sha256": "7adac82ca20e2a4b9421654f35b9de569fc3c40a19e348f525e807f3bba6758d",
+      "shot": 5
+    },
+    {
+      "combined_scanlines_sha256": "ed8a88a066111ae95677d250e5ce6019191323dec175801a5fecf6d6c769b978",
+      "frames": 120,
+      "project_sha256": "0ed0bbebe88cc30d1afc2244ba9609557a8e6524631ce37148db6abf8d5e2ed7",
+      "shot": 6
+    }
+  ],
+  "replay": [
+    {
+      "after": [
+        0.5400000214576721,
+        0.0560000017285347,
+        0.020999999716877937,
+        1.0
+      ],
+      "before": [
+        0.009721217676997185,
+        0.09989872574806213,
+        0.09758734703063965,
+        1.0
+      ],
+      "edited_frame": 60,
+      "external_paths": 0,
+      "frames": {
+        "1": {
+          "master_sha256": "8e6a1f357dcddacf873cdbe1c066d97253fc71a525f4fd802b85aa7629bf19ae",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "7fe7d627464ed009fc31803fc1313143f76744bd9c2b71c3f32f4d8c522b178e",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "120": {
+          "master_sha256": "018dad001b00971539a9900792bae21acf38ce866f13c92164b259301f3f6041",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "28a0ece85bf52831b4ad1dd68bef99dc9ca0f820b367497dc6e665f3ece8226d",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "60": {
+          "master_sha256": "75951d8961fd7e602e7d00faa5ab4fc159a096356ddb33fa99568a5422e49f89",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "eb61202bfee74c6ebd3a6e71c652d398d78774822665140227d76438c01b37c0",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        }
+      },
+      "index": 2,
+      "material": "Jade | Glaze",
+      "material_edit": {
+        "max_u16": 45066,
+        "mean_abs_u16": 2316.891313,
+        "over_16_levels_pixels": 202993,
+        "over_8bit_step_pixels": 248108,
+        "p999_u16": 44141.0,
+        "rms_u16": 7224.44385,
+        "total_pixels": 921600
+      },
+      "node": "Kiln colour",
+      "project_sha256": "1eee00dbaf32f37f56f1b7f994d644f0d75c95d89353b7cec793fc313b7f8464",
+      "shot": 1
+    },
+    {
+      "after": [
+        0.5400000214576721,
+        0.0560000017285347,
+        0.020999999716877937,
+        1.0
+      ],
+      "before": [
+        0.03071344457566738,
+        0.16826939582824707,
+        0.13563333451747894,
+        1.0
+      ],
+      "edited_frame": 60,
+      "external_paths": 0,
+      "frames": {
+        "1": {
+          "master_sha256": "edc9c37988decd9882b65754d6135bf5a4724c24edb935c2980e77dd9b2e1626",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "40829665b9762fdf7b4c9e0fb05a3f2337e2d4251ad8f74fee0e7fc72f73e512",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "120": {
+          "master_sha256": "3de38a220c7171a8ffba283b8bb4ea79bc355ab338a033c7b779ff38c66d2fc8",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "a5c4708f670d98e3b4cc416f053b25ce620737291b984df2fb2fbc2fc74657a8",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "60": {
+          "master_sha256": "82fce6e80279643d2e34b6bd3d2e9c3f8900186491f979f7eda40a5963c4f30c",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "62295766871cae57575c67e8f9e7e70d2838aa3471a87d7e830858c61ab023a6",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        }
+      },
+      "index": null,
+      "material": "Jade | Crown",
+      "material_edit": {
+        "max_u16": 42463,
+        "mean_abs_u16": 8953.9147,
+        "over_16_levels_pixels": 440108,
+        "over_8bit_step_pixels": 472279,
+        "p999_u16": 41472.401,
+        "rms_u16": 15129.409762,
+        "total_pixels": 921600
+      },
+      "node": "Principled BSDF",
+      "project_sha256": "d39f365561a7de51095f50c6ffaf3dbc90d5b72400347a362fb10c2b747a7623",
+      "shot": 2
+    },
+    {
+      "after": [
+        0.5400000214576721,
+        0.0560000017285347,
+        0.020999999716877937,
+        1.0
+      ],
+      "before": [
+        0.009721217676997185,
+        0.09989872574806213,
+        0.09758734703063965,
+        1.0
+      ],
+      "edited_frame": 60,
+      "external_paths": 0,
+      "frames": {
+        "1": {
+          "master_sha256": "42cd6133f30de33439d4c4a8c998d8f6f7d55a2f7c004e99c24c6e6d784e244e",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "3a65304a3acf3110e56c010f4448025e40ce8d03d4447205a74a5431529b7d9a",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "120": {
+          "master_sha256": "84bd9e91e2e0b645473cc3110645645862792d51a5ae1a68dd9c0424066fbf4d",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "583a6de61a2806746b735574c05fd304f68897fe886fc48b40ce9f0a30486398",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "60": {
+          "master_sha256": "b6ed8f34380764811459598f71035af31a8ff95ea37f7bc6ef63de2dcfacb481",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "3b51060fb99b94d3011a522b450b16b06c0238ad731dc94cf8f018fbc9086818",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        }
+      },
+      "index": 2,
+      "material": "Jade | Glaze",
+      "material_edit": {
+        "max_u16": 43247,
+        "mean_abs_u16": 411.393142,
+        "over_16_levels_pixels": 49576,
+        "over_8bit_step_pixels": 58416,
+        "p999_u16": 31473.203,
+        "rms_u16": 2725.099343,
+        "total_pixels": 921600
+      },
+      "node": "Kiln colour",
+      "project_sha256": "b5dfb93450565c4808d201a76c1efb0bf4b10029415229d5737e25d135e01f9d",
+      "shot": 3
+    },
+    {
+      "after": [
+        0.5400000214576721,
+        0.0560000017285347,
+        0.020999999716877937,
+        1.0
+      ],
+      "before": [
+        0.23074005544185638,
+        0.2788942754268646,
+        0.2788942754268646,
+        1.0
+      ],
+      "edited_frame": 60,
+      "external_paths": 0,
+      "frames": {
+        "1": {
+          "master_sha256": "4a296de3704f38bb9e5cc31ba8e344a8ecb9593231bd5285443d8d15b03aa58c",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "2846f2054c041580aca02c6ce9d351474bddf0400c4b77aac8876eacc996d72b",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "120": {
+          "master_sha256": "8a6dd53f39d1dd779ac2c21cd622875878388a7a80dbdf0d0567c78e65ca259f",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "0fa843a50a361b035b2e6038514f13a1eed6c9c71682f1a6211260e62428562c",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "60": {
+          "master_sha256": "e404266fe23c7c8f3f12b4b7b24a70989fb342db1a775c812664cbe95016deb1",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "d90e00e3e4d717d4ac8d2e568410f39d129c1fdc2b7d5c6df19e1729646a3c68",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        }
+      },
+      "index": 0,
+      "material": "Steel | Radial",
+      "material_edit": {
+        "max_u16": 30115,
+        "mean_abs_u16": 6879.178847,
+        "over_16_levels_pixels": 630571,
+        "over_8bit_step_pixels": 919149,
+        "p999_u16": 25419.401,
+        "rms_u16": 8538.180421,
+        "total_pixels": 921600
+      },
+      "node": "Range",
+      "project_sha256": "0a342e314c68ed5158022bc42a62167b3b4bbc9b6fd8ddd5a58270c07d23c411",
+      "shot": 4
+    },
+    {
+      "after": [
+        0.5400000214576721,
+        0.0560000017285347,
+        0.020999999716877937,
+        1.0
+      ],
+      "before": [
+        0.8148465752601624,
+        0.8148465752601624,
+        0.8307698965072632,
+        1.0
+      ],
+      "edited_frame": 60,
+      "external_paths": 0,
+      "frames": {
+        "1": {
+          "master_sha256": "2c4cf0d7839df5b3930d8607c92973b2b0b6362a960ddc53379c0fd91a18c92c",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "b9a2ec54b3303201c80e24a2f0c5b880c29f60e9be7db8fd449a2d3039def941",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "120": {
+          "master_sha256": "f39022f50b8089ad5cc2b766a520eb4198ada57a815d6056af80c49b3e0d5636",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "6104922646abe65261a5b4088451025d63fb1dc70175be1240ccccc2d3369555",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "60": {
+          "master_sha256": "ea31cb5dd6d898a11ccb8c47cad03973f65679c735271b706c989a6f2404fa6e",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "a2dc95f01379baecb075f6763c3897f7a311666d7ab47e628d7f76c8e30f6499",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        }
+      },
+      "index": 1,
+      "material": "Pearl | 00",
+      "material_edit": {
+        "max_u16": 33485,
+        "mean_abs_u16": 3246.920029,
+        "over_16_levels_pixels": 336913,
+        "over_8bit_step_pixels": 693324,
+        "p999_u16": 28266.401,
+        "rms_u16": 6241.691241,
+        "total_pixels": 921600
+      },
+      "node": "Pearly flecks",
+      "project_sha256": "7adac82ca20e2a4b9421654f35b9de569fc3c40a19e348f525e807f3bba6758d",
+      "shot": 5
+    },
+    {
+      "after": [
+        0.5400000214576721,
+        0.0560000017285347,
+        0.020999999716877937,
+        1.0
+      ],
+      "before": [
+        0.009721217676997185,
+        0.09989872574806213,
+        0.09758734703063965,
+        1.0
+      ],
+      "edited_frame": 60,
+      "external_paths": 0,
+      "frames": {
+        "1": {
+          "master_sha256": "f482262c737bb9cd3d238adac3d2109689abd9f97712bf2c00f43a0ffadf92e7",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "82cc896dc533399f206c585aacf06d8ccae3034e222ed7e8d89f444aa6f2be47",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "120": {
+          "master_sha256": "11b30d6f4b328e6b050827354869e7d33832664f256f6f1f3d75f6596361fa0b",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "c51daa7ee9d89993658e36e901a833f20a479dc99ceb5de31bd52c0e15baaa5b",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        },
+        "60": {
+          "master_sha256": "d4a6385136b2261f6c3506fe1f5d7f96566d7208a3b011984878beb422221d6f",
+          "max_u16": 0,
+          "mean_abs_u16": 0.0,
+          "over_16_levels_pixels": 0,
+          "over_8bit_step_pixels": 0,
+          "p999_u16": 0.0,
+          "replay_sha256": "b47e57c0f62cc0228cea96ca6ccfcb8685cc0d3bb2432f6c255374e9fab1e50e",
+          "rms_u16": 0.0,
+          "total_pixels": 921600
+        }
+      },
+      "index": 2,
+      "material": "Jade | Glaze",
+      "material_edit": {
+        "max_u16": 41083,
+        "mean_abs_u16": 552.179232,
+        "over_16_levels_pixels": 62111,
+        "over_8bit_step_pixels": 74490,
+        "p999_u16": 37782.401,
+        "rms_u16": 3197.354956,
+        "total_pixels": 921600
+      },
+      "node": "Kiln colour",
+      "project_sha256": "0ed0bbebe88cc30d1afc2244ba9609557a8e6524631ce37148db6abf8d5e2ed7",
+      "shot": 6
+    }
+  ],
+  "scene": {
+    "active_slot_frames": 1027117,
+    "external_files": 0,
+    "forms": 9,
+    "frames": 720,
+    "kernels": 5110,
+    "mechanical_frames": 240,
+    "peak_cache_error_mm": 3.05e-05,
+    "peak_pivot_mm": 4.71e-05,
+    "seconds": 30,
+    "shots": 6
+  },
+  "shots": [
+    {
+      "active_slot_frames": 0,
+      "angle_deg": [
+        -0.0,
+        -0.0
+      ],
+      "bake_mm": 0.0,
+      "frames": 120,
+      "grain_err": 1.49e-05,
+      "i": 1,
+      "motion_max_mm": 11.5585,
+      "motion_min_mm": 0.9412,
+      "objects": 710,
+      "pivot_mm": 0.0,
+      "rig": 3,
+      "samples": 40,
+      "seek_frames": [
+        120,
+        1,
+        60,
+        120,
+        60,
+        1
+      ]
+    },
+    {
+      "active_slot_frames": 35405,
+      "angle_deg": [
+        -0.0,
+        13.4
+      ],
+      "bake_mm": 3.05e-05,
+      "bolt_clear": 59,
+      "crossings": 0,
+      "first_mist": 87,
+      "frames": 120,
+      "grain_err": 1.49e-05,
+      "hard_parts": 313,
+      "i": 2,
+      "key_down": 45,
+      "lid_lifts": 74,
+      "motion_max_mm": 5.2783,
+      "motion_min_mm": 1.4168,
+      "objects": 710,
+      "pivot_mm": 2.11e-05,
+      "rig": 3,
+      "rigid_groups": 4,
+      "samples": 50,
+      "seek_frames": [
+        120,
+        1,
+        60,
+        120,
+        60,
+        1
+      ],
+      "tested_frames": 120
+    },
+    {
+      "active_slot_frames": 271649,
+      "angle_deg": [
+        13.4,
+        97.398
+      ],
+      "bake_mm": 3.05e-05,
+      "crossings": 0,
+      "frames": 120,
+      "grain_err": 1.49e-05,
+      "hard_parts": 313,
+      "i": 3,
+      "motion_max_mm": 13.7819,
+      "motion_min_mm": 5.2641,
+      "objects": 710,
+      "pivot_mm": 4.71e-05,
+      "rig": 3,
+      "rigid_groups": 4,
+      "samples": 58,
+      "seek_frames": [
+        120,
+        1,
+        60,
+        120,
+        60,
+        1
+      ],
+      "tested_frames": 120
+    },
+    {
+      "active_slot_frames": 278132,
+      "angle_deg": [
+        97.4,
+        97.4
+      ],
+      "bake_mm": 3.05e-05,
+      "drop_mm": 44.526,
+      "frames": 120,
+      "grain_err": 1.49e-05,
+      "i": 4,
+      "motion_max_mm": 9.8147,
+      "motion_min_mm": 0.4974,
+      "objects": 710,
+      "pivot_mm": 1.49e-05,
+      "rig": 3,
+      "samples": 48,
+      "seek_frames": [
+        120,
+        1,
+        60,
+        120,
+        60,
+        1
+      ]
+    },
+    {
+      "active_slot_frames": 268109,
+      "angle_deg": [
+        97.4,
+        97.4
+      ],
+      "bake_mm": 3.05e-05,
+      "frames": 120,
+      "grain_err": 1.49e-05,
+      "i": 5,
+      "motion_max_mm": 1.5309,
+      "motion_min_mm": 0.6394,
+      "objects": 710,
+      "pivot_mm": 1.49e-05,
+      "rig": 3,
+      "samples": 52,
+      "seek_frames": [
+        120,
+        1,
+        60,
+        120,
+        60,
+        1
+      ]
+    },
+    {
+      "active_slot_frames": 173822,
+      "angle_deg": [
+        97.4,
+        97.4
+      ],
+      "bake_mm": 3.05e-05,
+      "frames": 120,
+      "grain_err": 1.49e-05,
+      "i": 6,
+      "last_mist": 99,
+      "motion_max_mm": 38.7539,
+      "motion_min_mm": 1.7724,
+      "objects": 732,
+      "pivot_mm": 1.49e-05,
+      "rig": 3,
+      "samples": 50,
+      "seek_frames": [
+        120,
+        1,
+        60,
+        120,
+        60,
+        1
+      ]
+    }
+  ]
+}

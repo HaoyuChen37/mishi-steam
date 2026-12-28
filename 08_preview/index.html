@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title>米时　·　放映与分镜核对</title>
+<style>
+:root{--ink:#123b36;--paper:#f6f4eb;--pale:#c0d4c9;--brass:#8c5024;--rule:#c2cabe;--mute:#476159;--serif:"Noto Serif CJK SC","Songti SC",STSong,SimSun,serif}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;margin:0}
+main,header>div,footer>div,.chapters{max-width:1216px;padding:0 clamp(18px,4.5vw,72px);margin:auto}
+header,footer{color:var(--paper);background:#10342f}
+header>div{padding-top:clamp(20px,4vw,50px);padding-bottom:30px}
+.heading,.info,.line,.bar,.links,figcaption,.chapters{display:flex;align-items:center;justify-content:space-between;gap:1em}
+.line,.info,.label,.meta,figcaption,.chapters span{font:500 13px/1.65 ui-monospace,monospace;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.line,.info{color:var(--pale);flex-wrap:wrap}
+.line{border-bottom:1px solid #47746a;padding-bottom:13px}
+.line span:first-child{letter-spacing:.3em}
+.heading{padding:30px 0}
+h1,h2{font:500 clamp(40px,7vw,80px)/1.1 var(--serif);letter-spacing:.17em;margin:0}
+.heading p{margin:0;color:#d8e3d9;letter-spacing:.1em}
+h2{font-size:clamp(30px,4.5vw,54px);margin:14px 0}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.32em}
+a:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid #ce9241;outline-offset:5px}
+a:hover,summary:hover{color:var(--brass)}
+header a:hover,footer a:hover{color:#ffce8f}
+video,img{display:block;width:100%;height:auto}
+video{aspect-ratio:16/9;background:#081e1b;object-fit:contain}
+.info{margin-top:16px;gap:12px}
+nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+.chapters{display:grid;grid-template-columns:repeat(6,1fr);gap:0}
+.chapters a{text-decoration:none;display:flex;align-items:center;justify-content:center;gap:.6em;border-bottom:2px solid transparent;padding:16px 0}
+.chapters span,.label{color:var(--brass)}
+.chapters a:hover{border-color:var(--brass)}
+article{padding:clamp(32px,5vw,72px) 0;border-bottom:1px solid var(--rule);scroll-margin-top:60px}
+.row{display:grid;gap:clamp(20px,5vw,64px);grid-template-columns:2fr 3fr;align-items:center}
+p{margin:.9em 0}
+.meta,figcaption{color:var(--mute)}
+.links{justify-content:flex-start;flex-wrap:wrap;gap:1.5em;font-size:14px;margin-top:20px}
+figure{margin:28px 0 20px}
+figcaption{margin:8px 0;padding:0 6px}
+details{border-top:1px solid var(--rule)}
+summary{padding:12px 3px 2px;font-size:15px;cursor:pointer}
+details p{color:var(--mute);font-size:14px;margin:24px 0 10px}
+footer>div{padding-top:40px;padding-bottom:40px}
+footer .links{margin:0;gap:1.4em}
+footer p{font-size:14px;margin:22px 0 0;color:var(--pale)}
+@media(max-width:730px){
+.row{grid-template-columns:1fr}
+.heading{align-items:start;flex-direction:column;padding:24px 0;gap:12px}
+.heading p{font-size:14px}
+.line,.info{font-size:11px;gap:6px}
+.info a{display:block}
+.chapters a{flex-direction:column;gap:0;font-size:13px;padding:7px 0}
+.chapters span{font-size:11px}
+figcaption{font-size:10px;gap:2px;letter-spacing:0}
+.meta{font-size:12px}
+}
+@media print{nav,video,details{display:none}article{break-inside:avoid}header,footer{color:#000;background:white}}
+</style>
+</head>
+<body>
+<header id="film"><div>
+<div class="line"><span>MISHI</span><span>BA-047　 /　产品广告</span></div>
+<div class="heading"><h1>米时</h1><p>一锅饭出锅前后的三十秒。</p></div>
+<video preload="metadata" playsinline controls poster="../04_render/shot_06/mishi_0114.png" src="../07_output/Mishi.mp4"><a href="../07_output/Mishi.mp4">播放成片</a></video>
+<div class="info"><span>00:30　 /　1280 × 720　 /　24 FPS</span><a href="../07_output/Mishi.mp4">单独打开成片 ↗</a></div>
+</div></header>
+<nav aria-label="分镜"><div class="chapters"><a href="#S01"><span>S01</span>晨光</a><a href="#S02"><span>S02</span>解扣</a><a href="#S03"><span>S03</span>开盖</a><a href="#S04"><span>S04</span>凝露</a><a href="#S05"><span>S05</span>米粒</a><a href="#S06"><span>S06</span>上桌</a></div></nav>
+<main><article id="S01">
+<div class="row"><div><span class="label">S01　 /　00:00 – 00:05</span><h2>晨光</h2>
+<p>绕过瓷釉，到面板的最后一秒。机械声收住，屏幕与指示灯渐暗。</p>
+<p class="meta">成片第 1–120 帧　·　采样上限 40</p>
+<div class="links"><a download href="../01_project/Mishi_S01.blend">下载工程</a><a href="../04_render/shot_01/mishi_0060.png">第 60 帧原图</a></div></div>
+<video preload="none" playsinline controls poster="../04_render/shot_01/mishi_0060.png" src="shot_01/S01.mp4"><a href="shot_01/S01.mp4">播放小样</a></video></div>
+<figure><a href="shot_01/contact.jpg"><img loading="lazy" width="1936" height="368" alt="晨光的首、中、尾三帧" src="shot_01/contact.jpg"></a>
+<figcaption><span>001　起幅</span><span>060　中间帧</span><span>120　落幅</span></figcaption></figure>
+<details><summary>同帧复渲与材质测试</summary>
+<p>上排为交付原图，下排为从移位副本重渲的相同三帧。点击可看大图。</p>
+<a href="shot_01/compare.png"><img loading="lazy" width="1936" height="732" alt="原版和复渲版逐列对照" src="shot_01/compare.png"></a>
+<p>第 60 帧。左为移位副本，右为在副本中改动一处材质色值、另存重开后的结果。右图只用于说明可编辑性。</p>
+<a href="shot_01/edit.jpg"><img loading="lazy" width="1292" height="368" alt="单处材质改动前后" src="shot_01/edit.jpg"></a>
+</details></article>
+<article id="S02">
+<div class="row"><div><span class="label">S02　 /　00:05 – 00:10</span><h2>解扣</h2>
+<p>推近按键，锁舌后退。盖沿刚离开密封圈，两缕白雾从缝里透出。</p>
+<p class="meta">成片第 121–240 帧　·　采样上限 50</p>
+<div class="links"><a download href="../01_project/Mishi_S02.blend">下载工程</a><a href="../04_render/shot_02/mishi_0060.png">第 60 帧原图</a></div></div>
+<video preload="none" playsinline controls poster="../04_render/shot_02/mishi_0060.png" src="shot_02/S02.mp4"><a href="shot_02/S02.mp4">播放小样</a></video></div>
+<figure><a href="shot_02/contact.jpg"><img loading="lazy" width="1936" height="368" alt="解扣的首、中、尾三帧" src="shot_02/contact.jpg"></a>
+<figcaption><span>001　起幅</span><span>060　中间帧</span><span>120　落幅</span></figcaption></figure>
+<details><summary>同帧复渲与材质测试</summary>
+<p>上排为交付原图，下排为从移位副本重渲的相同三帧。点击可看大图。</p>
+<a href="shot_02/compare.png"><img loading="lazy" width="1936" height="732" alt="原版和复渲版逐列对照" src="shot_02/compare.png"></a>
+<p>第 60 帧。左为移位副本，右为在副本中改动一处材质色值、另存重开后的结果。右图只用于说明可编辑性。</p>
+<a href="shot_02/edit.jpg"><img loading="lazy" width="1292" height="368" alt="单处材质改动前后" src="shot_02/edit.jpg"></a>
+</details></article>
+<article id="S03">
+<div class="row"><div><span class="label">S03　 /　00:10 – 00:15</span><h2>开盖</h2>
+<p>沿铰链绕到侧面，锅盖升起缓停。逆光显出两股向上翻卷的蒸汽。</p>
+<p class="meta">成片第 241–360 帧　·　采样上限 58</p>
+<div class="links"><a download href="../01_project/Mishi_S03.blend">下载工程</a><a href="../04_render/shot_03/mishi_0060.png">第 60 帧原图</a></div></div>
+<video preload="none" playsinline controls poster="../04_render/shot_03/mishi_0060.png" src="shot_03/S03.mp4"><a href="shot_03/S03.mp4">播放小样</a></video></div>
+<figure><a href="shot_03/contact.jpg"><img loading="lazy" width="1936" height="368" alt="开盖的首、中、尾三帧" src="shot_03/contact.jpg"></a>
+<figcaption><span>001　起幅</span><span>060　中间帧</span><span>120　落幅</span></figcaption></figure>
+<details><summary>同帧复渲与材质测试</summary>
+<p>上排为交付原图，下排为从移位副本重渲的相同三帧。点击可看大图。</p>
+<a href="shot_03/compare.png"><img loading="lazy" width="1936" height="732" alt="原版和复渲版逐列对照" src="shot_03/compare.png"></a>
+<p>第 60 帧。左为移位副本，右为在副本中改动一处材质色值、另存重开后的结果。右图只用于说明可编辑性。</p>
+<a href="shot_03/edit.jpg"><img loading="lazy" width="1292" height="368" alt="单处材质改动前后" src="shot_03/edit.jpg"></a>
+</details></article>
+<article id="S04">
+<div class="row"><div><span class="label">S04　 /　00:15 – 00:20</span><h2>凝露</h2>
+<p>贴近内盖的同心纹，跟一滴冷凝水下滑，再把焦点移到饭面。</p>
+<p class="meta">成片第 361–480 帧　·　采样上限 48</p>
+<div class="links"><a download href="../01_project/Mishi_S04.blend">下载工程</a><a href="../04_render/shot_04/mishi_0060.png">第 60 帧原图</a></div></div>
+<video preload="none" playsinline controls poster="../04_render/shot_04/mishi_0060.png" src="shot_04/S04.mp4"><a href="shot_04/S04.mp4">播放小样</a></video></div>
+<figure><a href="shot_04/contact.jpg"><img loading="lazy" width="1936" height="368" alt="凝露的首、中、尾三帧" src="shot_04/contact.jpg"></a>
+<figcaption><span>001　起幅</span><span>060　中间帧</span><span>120　落幅</span></figcaption></figure>
+<details><summary>同帧复渲与材质测试</summary>
+<p>上排为交付原图，下排为从移位副本重渲的相同三帧。点击可看大图。</p>
+<a href="shot_04/compare.png"><img loading="lazy" width="1936" height="732" alt="原版和复渲版逐列对照" src="shot_04/compare.png"></a>
+<p>第 60 帧。左为移位副本，右为在副本中改动一处材质色值、另存重开后的结果。右图只用于说明可编辑性。</p>
+<a href="shot_04/edit.jpg"><img loading="lazy" width="1292" height="368" alt="单处材质改动前后" src="shot_04/edit.jpg"></a>
+</details></article>
+<article id="S05">
+<div class="row"><div><span class="label">S05　 /　00:20 – 00:25</span><h2>米粒</h2>
+<p>从米粒间横移。近景可见颗粒的形状、受光和水膜变化。</p>
+<p class="meta">成片第 481–600 帧　·　采样上限 52</p>
+<div class="links"><a download href="../01_project/Mishi_S05.blend">下载工程</a><a href="../04_render/shot_05/mishi_0060.png">第 60 帧原图</a></div></div>
+<video preload="none" playsinline controls poster="../04_render/shot_05/mishi_0060.png" src="shot_05/S05.mp4"><a href="shot_05/S05.mp4">播放小样</a></video></div>
+<figure><a href="shot_05/contact.jpg"><img loading="lazy" width="1936" height="368" alt="米粒的首、中、尾三帧" src="shot_05/contact.jpg"></a>
+<figcaption><span>001　起幅</span><span>060　中间帧</span><span>120　落幅</span></figcaption></figure>
+<details><summary>同帧复渲与材质测试</summary>
+<p>上排为交付原图，下排为从移位副本重渲的相同三帧。点击可看大图。</p>
+<a href="shot_05/compare.png"><img loading="lazy" width="1936" height="732" alt="原版和复渲版逐列对照" src="shot_05/compare.png"></a>
+<p>第 60 帧。左为移位副本，右为在副本中改动一处材质色值、另存重开后的结果。右图只用于说明可编辑性。</p>
+<a href="shot_05/edit.jpg"><img loading="lazy" width="1292" height="368" alt="单处材质改动前后" src="shot_05/edit.jpg"></a>
+</details></article>
+<article id="S06">
+<div class="row"><div><span class="label">S06　 /　00:25 – 00:30</span><h2>上桌</h2>
+<p>从米面拉远，最后一缕蒸汽散开。片名字形与敞开的电饭煲同框。</p>
+<p class="meta">成片第 601–720 帧　·　采样上限 50</p>
+<div class="links"><a download href="../01_project/Mishi_S06.blend">下载工程</a><a href="../04_render/shot_06/mishi_0060.png">第 60 帧原图</a></div></div>
+<video preload="none" playsinline controls poster="../04_render/shot_06/mishi_0060.png" src="shot_06/S06.mp4"><a href="shot_06/S06.mp4">播放小样</a></video></div>
+<figure><a href="shot_06/contact.jpg"><img loading="lazy" width="1936" height="368" alt="上桌的首、中、尾三帧" src="shot_06/contact.jpg"></a>
+<figcaption><span>001　起幅</span><span>060　中间帧</span><span>120　落幅</span></figcaption></figure>
+<details><summary>同帧复渲与材质测试</summary>
+<p>上排为交付原图，下排为从移位副本重渲的相同三帧。点击可看大图。</p>
+<a href="shot_06/compare.png"><img loading="lazy" width="1936" height="732" alt="原版和复渲版逐列对照" src="shot_06/compare.png"></a>
+<p>第 60 帧。左为移位副本，右为在副本中改动一处材质色值、另存重开后的结果。右图只用于说明可编辑性。</p>
+<a href="shot_06/edit.jpg"><img loading="lazy" width="1292" height="368" alt="单处材质改动前后" src="shot_06/edit.jpg"></a>
+</details></article></main>
+<footer><div><div class="links">
+<a href="#film">回到放映</a><a href="../README.md">复验说明</a><a href="../shotlist.csv">分镜表</a>
+<a href="QC.json">数据记录</a><a href="../manifest.json">工程清单</a><a href="../RIGHTS.md">权属说明</a><a href="../DELIVERY.md">附件清单</a>
+</div><p>每段小样都是 5 秒，分辨率为 640 × 360。全片请看顶部播放器。解压后按原目录打开此页即可离线浏览。</p></div></footer>
+</body></html>
